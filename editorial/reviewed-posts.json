@@ -1,6 +1,6 @@
 {
   "the-complete-guide-to-airbnb-pricing-strategy": {
-    "updated": "2026-11-22",
+    "updated": "2026-11-28",
     "title": "Airbnb Pricing Strategy: 3 Worked Examples",
     "description": "Compare three fictional Airbnb pricing scenarios. See how nightly rates, discounts, fees, and booked nights change the cash a host keeps.",
     "sections": [
@@ -31,6 +31,13 @@
         "paragraphs": [
           "Airbnb publishes different fee structures and says it is transitioning home hosts toward a single host service fee. The single-fee guidance describes 15.5% for most hosts, with exceptions. Confirm the fee on the relevant reservation and check the current guidance; do not use an old blanket 3% assumption for every listing. Additional host charges can also affect the fee base.",
           "Compare the guest-facing total for the same dates, length of stay and guest count, as well as the host payout. A cleaning charge paid by a guest is revenue and a separate turnover cost is an expense; omitting one side or counting it twice changes the model. Record refunds and adjustments separately."
+        ]
+      },
+      {
+        "heading": "Reconcile one reservation to the payout before comparing periods",
+        "paragraphs": [
+          "In a fictional reservation, the host records $420 of accommodation revenue and a $60 cleaning charge. The payout detail shows a $72 platform fee and a $40 refund, leaving $368. Match the $368 to the payout record and note the reservation ID, dates and any other reservations included in the same transfer.",
+          "If the turnover invoice for that stay is $55, the reservation leaves $313 after turnover and before other costs. Record the $55 separately from the $60 charged to the guest. If the bank deposit includes several reservations, tie it to the payout statement before matching individual fees and refunds."
         ]
       },
       {
