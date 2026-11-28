@@ -95,6 +95,11 @@ for (const post of posts) {
   const sourceHtml = post.sources?.length ? `<section><h2>Sources and scope</h2><p>Primary sources checked ${esc(post.sourcesChecked || "October 25, 2026")}. Operating examples and proposed workflows are editorial guidance, not reported client outcomes.</p><ul>${post.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('')}</ul></section>` : '';
   const linkHtml = post.relatedLinks?.length ? `<section><h2>Practical next steps</h2><ul>${post.relatedLinks.map(s=>`<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('')}</ul></section>` : '';
 
+  const jumpSections = post.showSectionNavigation ? post.sections.filter(section => section.id) : [];
+  const sectionNavigation = jumpSections.length
+    ? `<nav aria-label="In this pricing guide"><ul>${jumpSections.map(section => `<li><a href="#${esc(section.id)}">${esc(section.heading)}</a></li>`).join('')}</ul></nav>`
+    : '';
+
   // FAQ section
   const faqHtml = post.faqs.length ? `
 <section class="faq-section">
@@ -207,6 +212,7 @@ ${related.map(r => `
 <h1>${esc(post.title)}</h1>
 <p class="fine">Published ${post.date}${post.updated ? ' · Updated ' + post.updated : ''} &middot; ${Math.max(1, Math.ceil(wordCount / 200))} minute read</p>
 ${earlyRecommendation ? recommendationHtml : ''}
+${sectionNavigation}
 ${editorialHtml}
 ${sourceHtml}
 ${linkHtml}

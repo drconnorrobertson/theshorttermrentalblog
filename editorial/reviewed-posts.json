@@ -1,5 +1,6 @@
 {
   "the-complete-guide-to-airbnb-pricing-strategy": {
+    "showSectionNavigation": true,
     "updated": "2026-11-28",
     "title": "Airbnb Pricing Strategy: 3 Worked Examples",
     "description": "Compare three fictional Airbnb pricing scenarios. See how nightly rates, discounts, fees, and booked nights change the cash a host keeps.",
@@ -12,6 +13,7 @@
         ]
       },
       {
+        "id": "pricing-scenarios",
         "heading": "Three fictional scenarios: more nights can leave less cash",
         "paragraphs": [
           "All amounts are fictional US dollars. The calculation assumes a 15.5% host service fee on accommodation revenue only, $30 of selected variable costs per sold night, $70 per completed stay for turnover, and $1,500 of selected fixed operating costs. Guest-paid cleaning and other host charges are zero. Taxes, refunds and currency effects are not modeled. Use the actual fee base and transaction fee for your listing rather than applying this assumption indiscriminately.",
@@ -49,6 +51,7 @@
         ]
       },
       {
+        "id": "pricing-review-log",
         "heading": "Use a review log with comparable periods",
         "paragraphs": [
           "Keep a dated reason for each pricing change and the next review date. Preserve the prior settings and actual results. Note unavailable nights, owner blocks, local events, cancellations and changes to the listing, so a different calendar is not presented as a clean price experiment.",
