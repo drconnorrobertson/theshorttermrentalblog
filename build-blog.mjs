@@ -224,6 +224,7 @@ ${earlyRecommendation ? recommendationHtml : ''}
 ${sectionNavigation}
 ${editorialHtml}
 ${pricingExampleHtml}
+${isCancellationGuide ? `<section aria-labelledby="rebooking-payout-check"><h2 id="rebooking-payout-check">Reconcile the payout if the cancelled dates rebook</h2><p>Keep separate records for the cancelled reservation and any replacement booking. Compare final payouts and count only the nights actually occupied. Use the <a href="/blog/the-complete-guide-to-airbnb-pricing-strategy#pricing-cancellation-example">worked cancellation and rebooking example</a> to make the comparison before changing the rate again.</p></section>` : ""}
 ${sourceHtml}
 ${linkHtml}
 ${ctaHtml}
