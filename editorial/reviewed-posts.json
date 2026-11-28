@@ -51,6 +51,15 @@
         ]
       },
       {
+        "id": "pricing-test-before-after",
+        "heading": "How to test a pricing change against comparable dates",
+        "paragraphs": [
+          "Choose the comparison dates before changing a rate. Match weekdays, booking lead time, available inventory and minimum-stay rules. Flag events or closures separately. Save the published guest quote and the host-side rate so a change in fees does not look like a change in nightly pricing.",
+          "In a fictional test, four comparable booked nights at $150 generated $600 of room revenue. Four at $165 generated $660. If added costs were $24, the contribution gain was $36 under those assumptions. Record how many nights were available in each window as well as how many booked. A change in available inventory can alter the comparison even if the number booked is unchanged.",
+          "Set a review date and record what would cause you to restore the previous rate. Save the baseline and the new settings together. If a promotion or calendar rule changed during the test, record it before attributing the result to the nightly rate."
+        ]
+      },
+      {
         "id": "pricing-review-log",
         "heading": "Use a review log with comparable periods",
         "paragraphs": [
