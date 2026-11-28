@@ -117,6 +117,15 @@ ${post.faqs.map(faq => `
   const editorialHtml = isWelcomeGuide ? `<div id="expanded-editorial-body">${bodyHtml}${faqHtml}</div>` : isCancellationGuide ? `<div id="editorial-body">${bodyHtml}${faqHtml}</div>` : bodyHtml;
   const remainingFaqHtml = (isWelcomeGuide || isCancellationGuide) ? '' : faqHtml;
 
+  const pricingExampleIntroductions = {
+    'dynamic-pricing-strategy-for-short-term-rentals-maximize-revenue': 'After changing a rate rule, use a matched-date test to compare room revenue and the change in operating contribution.',
+    'str-revenue-management-beyond-dynamic-pricing': 'When reviewing a pricing experiment, compare bookings alongside sellable inventory and any changes in stay restrictions.'
+  };
+  const pricingExampleIntroduction = pricingExampleIntroductions[post.slug];
+  const pricingExampleHtml = pricingExampleIntroduction
+    ? `<section><h2>Test a rate change</h2><p>${esc(pricingExampleIntroduction)} Follow the <a href="/blog/the-complete-guide-to-airbnb-pricing-strategy#pricing-test-before-after">worked example for comparable booking dates</a>.</p></section>`
+    : '';
+
   // Related posts (same category, max 3)
   const related = posts
     .filter(p => p.category === post.category && p.id !== post.id)
@@ -214,6 +223,7 @@ ${related.map(r => `
 ${earlyRecommendation ? recommendationHtml : ''}
 ${sectionNavigation}
 ${editorialHtml}
+${pricingExampleHtml}
 ${sourceHtml}
 ${linkHtml}
 ${ctaHtml}
