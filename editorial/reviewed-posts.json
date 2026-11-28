@@ -34,6 +34,7 @@
         ]
       },
       {
+        "id": "reservation-payout-example",
         "heading": "Reconcile one reservation to the payout before comparing periods",
         "paragraphs": [
           "In a fictional reservation, the host records $420 of accommodation revenue and a $60 cleaning charge. The payout detail shows a $72 platform fee and a $40 refund, leaving $368. Match the $368 to the payout record and note the reservation ID, dates and any other reservations included in the same transfer.",
@@ -367,6 +368,10 @@
       {
         "label": "Compare the separate fictional pricing scenarios",
         "url": "/blog/the-complete-guide-to-airbnb-pricing-strategy"
+      },
+      {
+        "label": "Trace an example reservation from charges to payout",
+        "url": "/blog/the-complete-guide-to-airbnb-pricing-strategy#reservation-payout-example"
       },
       {
         "label": "Review address-level market evidence",
