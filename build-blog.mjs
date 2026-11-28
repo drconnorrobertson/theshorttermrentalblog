@@ -123,7 +123,7 @@ ${post.faqs.map(faq => `
   };
   const pricingExampleIntroduction = pricingExampleIntroductions[post.slug];
   const pricingExampleHtml = pricingExampleIntroduction
-    ? `<section><h2>Test a rate change</h2><p>${esc(pricingExampleIntroduction)} Follow the <a href="/blog/the-complete-guide-to-airbnb-pricing-strategy#pricing-test-before-after">worked example for comparable booking dates</a>.</p></section>`
+    ? `<section><h2>Test a rate change</h2><p>${esc(pricingExampleIntroduction)} Follow the <a href="/blog/the-complete-guide-to-airbnb-pricing-strategy#pricing-test-before-after">worked example for comparable booking dates</a>.</p>${post.slug === "str-revenue-management-beyond-dynamic-pricing" ? `<p>If a booking cancels during the test, separate the cancelled payout from the replacement stay before comparing results. See the <a href="/blog/the-complete-guide-to-airbnb-pricing-strategy#pricing-cancellation-example">worked cancellation and rebooking example</a>.</p>` : ""}</section>`
     : '';
 
   // Related posts (same category, max 3)
