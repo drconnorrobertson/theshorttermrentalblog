@@ -1,7 +1,8 @@
 {
   "the-complete-guide-to-airbnb-pricing-strategy": {
     "updated": "2026-11-22",
-    "description": "A fictional Airbnb pricing example compares occupancy, nightly rates, turnover costs and a limited cash balance, with CSV calculations and a blank review log.",
+    "title": "Airbnb Pricing Strategy: 3 Worked Examples",
+    "description": "Compare three fictional Airbnb pricing scenarios. See how nightly rates, discounts, fees, and booked nights change the cash a host keeps.",
     "sections": [
       {
         "heading": "Start with a dated calendar and a cost definition",
